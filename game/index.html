@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dune Ridge Grand Prix — Sirkuit Ngarai Pasir</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #14161c; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  #wrap { width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #dfb268; }
+  #help { color: #8b93a3; font: 13px Arial, sans-serif; text-align: center; padding: 8px 0; }
+  #help b { color: #e8e8e8; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help"><b>↑ ↓ ← → / WASD</b> mengemudi &nbsp;·&nbsp; <b>Spasi</b> drift &nbsp;·&nbsp; <b>P</b> jeda &nbsp;·&nbsp; <b>R</b> ulang &nbsp;·&nbsp; <b>M</b> bisu &nbsp;·&nbsp; klik tombol di layar</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
